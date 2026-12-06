@@ -1,16 +1,20 @@
-# IslandAgent（ClassIsland 2.x）
+<div align="center">
 
-## 作者
+# <img src="https://raw.githubusercontent.com/MEMZ-Chrome/ClassIsland-AIAuto/main/ClassIsland.Automation.V2/icon.png" width="36" height="36" align="absmiddle"/> IslandAgent
 
-MEMZ-Chrome · [Bilibili](https://space.bilibili.com/1353783215)
+**ClassIsland 2.x 插件** · 作者：MEMZ-Chrome · [Bilibili](https://space.bilibili.com/1353783215)
 
 开发不易，喜欢的话去点个关注吧~
+
+</div>
 
 ---
 
 给 ClassIsland 2.x 用的 AI 插件。接上一个 OpenAI 兼容的接口以后，打字就能让它改课表、改设置。
 
 用 1.x 的请去 [ClassIsland-AIAuto-V1](https://github.com/MEMZ-Chrome/ClassIsland-AIAuto-V1)。两个版本的代码是分开的，因为 1.x 和 2.x 的档案结构差别不小：ID 一边是 string 一边是 Guid，时间一边是 DateTime 一边是 TimeSpan。之前试过用一套代码兼容两边，结果两边都难编译，后来就干脆拆成了两个仓库。
+
+> 所有功能均已充分测试，但仍可能存在未覆盖的边缘情况，遇到问题欢迎提 Issue。
 
 ## 能干什么
 
