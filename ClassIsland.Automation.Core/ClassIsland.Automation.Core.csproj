@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+      本仓库只面向 ClassIsland 2.x（Avalonia）。
+      1.x 版本已拆分为独立仓库 ClassIsland-AIAuto-V1，两边不再共用 Core ——
+      两代宿主的档案模型不兼容（字典键 string vs Guid，时间项 DateTime vs TimeSpan）。
+    -->
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ClassIsland.Automation.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="9.0.2" />
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="8.0.0" />
+    <PackageReference Include="QRCoder" Version="1.6.0" />
+    <PackageReference Include="ClassIsland.Shared.IPC" Version="2.0.4">
+      <ExcludeAssets>runtime; native</ExcludeAssets>
+    </PackageReference>
+    <PackageReference Include="ClassIsland.Shared" Version="2.0.4">
+      <ExcludeAssets>runtime; native</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

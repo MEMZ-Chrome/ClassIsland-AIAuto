@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+dist/
+ci/
+ci1/
+tmp_classisland/
+classisland-1x/
+classisland-2x/
+memory.md
